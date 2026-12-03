@@ -1,0 +1,9 @@
+{
+  "folder": "C:\\Users\\abhir\\Downloads\\File_Integrity_Monitor_Mini_Project (1)\\File_Integrity_Monitor\\demo_files",
+  "created_at": "2026-11-20T15:38:21.701259",
+  "algorithm": "SHA-256",
+  "files": {
+    "main.py": "994a8f70cd305cf43b942ce75afeefbdd905a64f1198dd6c1cfcee4c0298dbc2",
+    "sample.txt": "d8bd0347bc2b931636d3a3df28f2514750591a7ab7ae9d305e3cf6700b65fde2"
+  }
+}
