@@ -22,13 +22,3 @@ The app calculates a SHA-256 hash for every file and stores the relative file pa
 - Only in current scan = ADDED
 - Only in baseline = DELETED
 
-## Viva questions
-**What is file integrity monitoring?** A security technique that detects changes to files.
-
-**What is SHA-256?** A cryptographic hash function that produces a 256-bit digest.
-
-**What is a baseline?** A saved record of the original file paths and their hashes.
-
-**Does this project prevent attacks?** No. It detects file changes; it does not block them or identify who made them.
-
-**Limitation:** The baseline is stored locally in `baseline.json`. A person who can alter that file could tamper with the baseline. This is an educational demo, not production security software. Only monitor folders you own or are authorized to inspect.
